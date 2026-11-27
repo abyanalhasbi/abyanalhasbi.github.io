@@ -17,6 +17,13 @@
     li { background: rgba(255,255,255,0.06); margin: 8px 0; padding: 12px; border-radius: 12px; }
     .btn { display: inline-block; background: #2f5bea; color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 10px; margin: 6px; font-weight: bold; }
     .foto { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid #4f7bff; box-shadow: 0 0 25px rgba(79,123,255,0.6); }
+
+    /* animasi muncul pas scroll */
+    .js .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s ease, transform 0.8s ease; }
+    .js .reveal.show { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+    }
   </style>
 </head>
 <body>
@@ -27,18 +34,18 @@
     <a href="#kontak">Kontak</a>
   </nav>
 
-  <section id="home">
+  <section id="home" class="reveal">
     <img class="foto" src="foto.jpg" alt="Foto Abyan">
     <h1>Halo, gw Abyan</h1>
     <p>Gw lagi belajar ngoding.</p>
   </section>
 
-  <section id="tentang">
+  <section id="tentang" class="reveal">
     <h2>Tentang Gw</h2>
     <p>Abyan. Sekolah di PonPes ATTAHIYAH, hobi berenang dan main game, lagi belajar ngoding.</p>
   </section>
 
-  <section id="hobi">
+  <section id="hobi" class="reveal">
     <h2>Hobi</h2>
     <ul>
       <li>Berenang</li>
@@ -46,10 +53,24 @@
     </ul>
   </section>
 
-  <section id="kontak">
+  <section id="kontak" class="reveal">
     <h2>Kontak</h2>
     <a class="btn" href="https://instagram.com/abyan_alhsb">Instagram</a>
     <a class="btn" href="mailto:abyanalhasbi08@gmail.com">Email</a>
   </section>
+
+  <script>
+    document.documentElement.classList.add('js');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
 </body>
 </html>
