@@ -4,29 +4,99 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Halo, gw Abyan Al-hasbi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --krem: #f6efdf;
+      --gading: #fffaf0;
+      --emas: #b8923a;
+      --emas-terang: #d9b85f;
+      --anggur: #7a1f2b;
+      --tinta: #2b2118;
+    }
     html { scroll-behavior: smooth; }
-    body { margin: 0; font-family: sans-serif; background: #0a0f1f; color: #e6e9f2; text-align: center; }
-    nav { position: fixed; top: 16px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; padding: 6px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 999px; backdrop-filter: blur(10px); z-index: 10; }
-    nav a { color: #fff; text-decoration: none; font-size: 13px; font-weight: bold; padding: 8px 11px; border-radius: 999px; }
-    nav a:hover { background: #2f5bea; }
-    section { padding: 100px 24px 40px; max-width: 600px; margin: 0 auto; }
-    h1 { font-size: 2.2rem; color: #4f7bff; }
-    h2 { color: #fff; }
+    body {
+      margin: 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 19px;
+      font-weight: 500;
+      color: var(--tinta);
+      text-align: center;
+      background-color: var(--krem);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(201,162,75,0.16), transparent 40%),
+        radial-gradient(circle at 85% 90%, rgba(122,31,43,0.10), transparent 40%);
+    }
+    /* pita emas dan anggur di paling atas */
+    body::before {
+      content: "";
+      position: fixed; top: 0; left: 0; right: 0; height: 8px; z-index: 20;
+      background: repeating-linear-gradient(90deg, var(--emas) 0 14px, var(--anggur) 14px 28px);
+    }
+
+    nav {
+      position: fixed; top: 20px; left: 50%; transform: translateX(-50%);
+      display: flex; gap: 2px; padding: 5px;
+      background: rgba(255,250,240,0.92);
+      border: 1px solid var(--emas);
+      box-shadow: 0 0 0 3px rgba(255,250,240,0.9), 0 0 0 4px var(--emas), 0 8px 20px rgba(0,0,0,0.15);
+      border-radius: 999px; backdrop-filter: blur(8px); z-index: 10;
+    }
+    nav a {
+      font-family: 'Cinzel', serif; font-size: 11px; font-weight: 700; letter-spacing: 0.5px;
+      text-transform: uppercase; text-decoration: none; color: var(--anggur);
+      padding: 8px 10px; border-radius: 999px;
+    }
+    nav a:hover { background: var(--anggur); color: var(--gading); }
+
+    section { padding: 110px 24px 40px; max-width: 600px; margin: 0 auto; }
+
+    h1 { font-family: 'Cinzel', serif; font-size: 2rem; color: var(--anggur); letter-spacing: 1px; margin: 18px 0 6px; }
+    h2 { font-family: 'Cinzel', serif; font-size: 1.5rem; color: var(--anggur); letter-spacing: 2px; text-transform: uppercase; }
+    h2::after { content: "❖"; display: block; color: var(--emas); font-size: 14px; margin-top: 8px; }
+    p { line-height: 1.5; }
+
     ul { list-style: none; padding: 0; }
-    li { background: rgba(255,255,255,0.06); margin: 8px 0; padding: 12px; border-radius: 12px; }
-    .btn { display: inline-block; background: #2f5bea; color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 10px; margin: 6px; font-weight: bold; }
-    .foto { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid #4f7bff; box-shadow: 0 0 25px rgba(79,123,255,0.6); }
+    li {
+      background: rgba(255,255,255,0.75); margin: 10px 0; padding: 12px;
+      border: 1px solid var(--emas-terang); border-radius: 4px;
+      box-shadow: inset 0 0 0 3px #fff, inset 0 0 0 4px rgba(184,146,58,0.5);
+    }
+
+    .btn {
+      display: inline-block; font-family: 'Cinzel', serif; font-weight: 700; font-size: 14px; letter-spacing: 1px;
+      color: var(--tinta); text-decoration: none; padding: 10px 22px; margin: 6px;
+      background: linear-gradient(135deg, var(--emas-terang), var(--emas));
+      border: 1px solid var(--emas); border-radius: 4px;
+      box-shadow: 0 4px 12px rgba(184,146,58,0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(184,146,58,0.5); }
+
+    .foto {
+      width: 160px; height: 160px; border-radius: 50%; object-fit: cover;
+      border: 4px solid var(--emas);
+      box-shadow: 0 0 0 6px var(--krem), 0 0 0 8px var(--emas), 0 12px 30px rgba(0,0,0,0.25);
+    }
 
     /* kartu proyek */
-    .kartu-grid { display: grid; gap: 16px; }
-    .kartu { text-align: left; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 18px; transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease; }
-    .kartu:hover { transform: translateY(-6px); border-color: #4f7bff; box-shadow: 0 10px 30px rgba(79,123,255,0.25); }
-    .kartu h3 { margin: 0 0 6px; color: #fff; }
-    .kartu p { margin: 0 0 12px; color: #aab3cc; font-size: 14px; }
-    .tag { display: inline-block; font-size: 12px; background: rgba(79,123,255,0.2); color: #8fb0ff; padding: 4px 10px; border-radius: 999px; margin-right: 6px; }
-    .kartu .btn { margin: 8px 0 0; padding: 8px 16px; font-size: 14px; }
+    .kartu-grid { display: grid; gap: 18px; }
+    .kartu {
+      text-align: left; background: rgba(255,255,255,0.75); padding: 20px;
+      border: 1px solid var(--emas-terang); border-radius: 4px;
+      box-shadow: inset 0 0 0 4px #fff, inset 0 0 0 5px rgba(184,146,58,0.55);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .kartu:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 4px #fff, inset 0 0 0 5px var(--emas), 0 14px 28px rgba(122,31,43,0.2); }
+    .kartu h3 { font-family: 'Cinzel', serif; margin: 0 0 6px; color: var(--anggur); font-size: 1.1rem; }
+    .kartu p { margin: 0 0 12px; }
+    .tag { display: inline-block; font-family: 'Cinzel', serif; font-size: 11px; background: var(--anggur); color: var(--gading); padding: 4px 10px; border-radius: 3px; margin-right: 6px; }
+    .kartu .btn { margin: 8px 0 0; padding: 8px 18px; font-size: 13px; }
     .kosong { opacity: 0.6; }
+
+    footer { padding: 30px 24px 40px; font-size: 14px; color: var(--anggur); }
 
     /* animasi muncul pas scroll */
     .js .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s ease, transform 0.8s ease; }
@@ -66,7 +136,7 @@
     <div class="kartu-grid">
       <div class="kartu">
         <h3>Website Perkenalan</h3>
-        <p>Proyek pertama gw: website pribadi dengan tema gelap, navbar melayang, dan animasi scroll.</p>
+        <p>Proyek pertama gw: website pribadi dengan navbar melayang, animasi scroll, dan tema mewah.</p>
         <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
         <br>
         <a class="btn" href="https://abyanalhasbi.github.io">Lihat</a>
@@ -89,6 +159,8 @@
     <a class="btn" href="https://instagram.com/abyan_alhsb">Instagram</a>
     <a class="btn" href="mailto:abyanalhasbi08@gmail.com">Email</a>
   </section>
+
+  <footer>❖ Abyan Al-hasbi ❖</footer>
 
   <script>
     document.documentElement.classList.add('js');
