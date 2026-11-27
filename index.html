@@ -1,17 +1,17 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f6efdf">
+  <meta name="description" content="Website pribadi Abyan Al-Hasbi">
   <title>Abyan Al-Hasbi | Personal Website</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./style.css?v=3">
 </head>
 <body>
   <div class="top-line"></div>
@@ -28,22 +28,21 @@
     </div>
 
     <div class="nav-actions">
-      <button id="themeToggle" aria-label="Ganti tema">☾</button>
-      <button id="menuToggle" aria-label="Buka menu">☰</button>
+      <button id="themeToggle" aria-label="Ganti tema" type="button">☾</button>
+      <button id="menuToggle" aria-label="Buka menu" type="button">☰</button>
     </div>
   </nav>
 
   <main>
     <section id="home" class="hero reveal">
-      <div class="hero-decoration">❖</div>
-
-      <img class="foto" src="foto.jpg" alt="Foto Abyan">
+      <div class="hero-decoration" aria-hidden="true">❖</div>
+      <img class="foto" src="./foto.jpg" alt="Foto Abyan">
 
       <p class="eyebrow">SALVE • WELCOME</p>
       <h1>Halo, gw <span>Abyan.</span></h1>
 
       <p class="hero-description">
-        Gw seorang <span id="typing"></span><span class="cursor">|</span>
+        Gw seorang <span id="typing">pelajar.</span><span class="cursor">|</span>
       </p>
 
       <p class="intro">
@@ -58,8 +57,8 @@
       </div>
 
       <div class="clock-box">
-        <span id="clock">00:00:00</span>
-        <small id="date"></small>
+        <span id="clock">--:--:--</span>
+        <small id="date">Memuat tanggal...</small>
       </div>
 
       <div class="ornament">✦ ───────── ❖ ───────── ✦</div>
@@ -74,16 +73,8 @@
         <div class="about-symbol">A</div>
         <div class="about-text">
           <h3>Halo, gw Abyan Al-Hasbi.</h3>
-          <p>
-            Gw sekolah di PonPes ATTAHIYAH.
-            Gw suka belajar hal baru, terutama di bidang
-            teknologi dan coding.
-          </p>
-          <p>
-            Website ini jadi tempat gw memperkenalkan diri,
-            berbagi hobi, dan menampilkan proyek-proyek
-            yang sedang gw kerjakan.
-          </p>
+          <p>Gw sekolah di PonPes ATTAHIYAH. Gw suka belajar hal baru, terutama di bidang teknologi dan coding.</p>
+          <p>Website ini jadi tempat gw memperkenalkan diri, berbagi hobi, dan menampilkan proyek-proyek yang sedang gw kerjakan.</p>
         </div>
       </div>
     </section>
@@ -99,13 +90,11 @@
           <h3>Berenang</h3>
           <p>Menikmati waktu di air dan menyegarkan pikiran.</p>
         </article>
-
         <article class="card">
           <div class="card-icon">♟</div>
           <h3>Main Game</h3>
           <p>Menjelajahi dunia game dan mencoba tantangan baru.</p>
         </article>
-
         <article class="card">
           <div class="card-icon">⌘</div>
           <h3>Coding</h3>
@@ -123,21 +112,14 @@
         <article class="project-card">
           <span class="tag">HTML • CSS • JS</span>
           <h3>Website Perkenalan</h3>
-          <p>
-            Website pribadi pertama gw dengan tema klasik,
-            animasi, dan berbagai fitur menarik.
-          </p>
-          <a class="project-link" href="https://abyanalhasbi.github.io">
-            Lihat Website ↗
-          </a>
+          <p>Website pribadi pertama gw dengan tema klasik, animasi, dan berbagai fitur menarik.</p>
+          <a class="project-link" href="https://abyanalhasbi.github.io">Lihat Website ↗</a>
         </article>
-
         <article class="project-card coming">
           <span class="tag">SEGERA HADIR</span>
           <h3>Proyek Berikutnya</h3>
           <p>Masih dalam proses persiapan. Tunggu update berikutnya.</p>
         </article>
-
         <article class="project-card coming">
           <span class="tag">SEGERA HADIR</span>
           <h3>Proyek Berikutnya</h3>
@@ -156,11 +138,9 @@
       <p class="number">04 / HUBUNGI</p>
       <h2>Kontak <span>Gw</span></h2>
       <div class="section-line"></div>
-
       <p class="contact-text">Makasih udah mampir ke website gw!</p>
-
       <div class="contact-buttons">
-        <a class="btn" href="https://instagram.com/abyan_alhsb" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn" href="https://instagram.com/abyan_alhsb" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a class="btn btn-outline" href="mailto:abyanalhasbi08@gmail.com">Email</a>
       </div>
     </section>
@@ -173,7 +153,7 @@
   </footer>
 
   <div class="music-player">
-    <button id="musicPlay" aria-label="Putar musik">▶</button>
+    <button id="musicPlay" aria-label="Pilih atau putar musik" type="button">▶</button>
     <div class="music-info">
       <strong id="musicName">Musik Pribadi</strong>
       <label for="musicFile">Pilih lagu dari perangkat</label>
@@ -182,9 +162,8 @@
   </div>
 
   <audio id="audio"></audio>
+  <button id="backTop" aria-label="Kembali ke atas" type="button">↑</button>
 
-  <button id="backTop" aria-label="Kembali ke atas">↑</button>
-
-  <script src="script.js"></script>
+  <script src="./script.js?v=3" defer></script>
 </body>
 </html>
