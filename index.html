@@ -1,99 +1,190 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0c0b09">
-  <meta name="description" content="Website personal Abyan — belajar, berkarya, dan terus berkembang.">
-  <title>Abyan Al-hasbi — Roman Luxury Portfolio</title>
+  <meta name="theme-color" content="#f6efdf">
+  <title>Abyan Al-Hasbi | Personal Website</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="loader" id="loader" aria-label="Memuat website">
-    <div class="loader-mark">A<span>✦</span></div>
-    <p>ABYAN AL-HASBI</p>
-    <div class="loader-line"><span></span></div>
-  </div>
+  <div class="top-line"></div>
 
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Abyan, kembali ke beranda"><span class="brand-symbol">A</span><span>ABYAN<span class="brand-dot">.</span></span></a>
-    <nav class="main-nav" id="mainNav">
-      <a href="#home">Home</a><a href="#about">Tentang</a><a href="#interests">Minat</a><a href="#projects">Proyek</a><a href="#contact">Kontak</a>
-    </nav>
-    <div class="header-actions">
-      <button class="icon-button" id="themeToggle" aria-label="Ganti tema" title="Ganti tema">☼</button>
-      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+  <nav class="navbar">
+    <a class="brand" href="#home">❖ ABYAN ❖</a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#hobi">Hobi</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#kontak">Kontak</a>
     </div>
-  </header>
+
+    <div class="nav-actions">
+      <button id="themeToggle" aria-label="Ganti tema">☾</button>
+      <button id="menuToggle" aria-label="Buka menu">☰</button>
+    </div>
+  </nav>
 
   <main>
-    <section class="hero section-shell" id="home">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span></span> PERSONAL PORTFOLIO</p>
-        <p class="hero-kicker">Salve, welcome to my little corner</p>
-        <h1>Halo, gw <span>Abyan</span><br>senang bertemu lu.</h1>
-        <p class="hero-description">Gw lagi belajar ngoding, bereksperimen dengan ide, dan membangun sesuatu dari rasa penasaran.</p>
-        <div class="typing-line"><span class="typing-prefix">Saat ini:</span> <strong id="typedText">Belajar coding</strong><i class="cursor"></i></div>
-        <div class="hero-actions"><a class="button button-gold" href="#projects">Lihat proyek <span>↗</span></a><a class="text-link" href="#about">Kenali gw <span>↓</span></a></div>
+    <section id="home" class="hero reveal">
+      <div class="hero-decoration">❖</div>
+
+      <img class="foto" src="foto.jpg" alt="Foto Abyan">
+
+      <p class="eyebrow">SALVE • WELCOME</p>
+      <h1>Halo, gw <span>Abyan.</span></h1>
+
+      <p class="hero-description">
+        Gw seorang <span id="typing"></span><span class="cursor">|</span>
+      </p>
+
+      <p class="intro">
+        Selamat datang di website pribadi gw.
+        Tempat berbagi cerita, hobi, dan perjalanan
+        gw dalam belajar hal-hal baru.
+      </p>
+
+      <div class="hero-buttons">
+        <a class="btn" href="#tentang">Kenali Gw</a>
+        <a class="btn btn-outline" href="#proyek">Lihat Proyek</a>
       </div>
-      <div class="hero-art reveal">
-        <div class="art-halo"></div><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
-        <div class="monogram-card"><span class="monogram-top">A • A</span><span class="monogram">A</span><span class="monogram-bottom">DISCOVER · CREATE · GROW</span></div>
-        <span class="art-star star-a">✦</span><span class="art-star star-b">✧</span><span class="art-caption">EST. IN CURIOSITY</span>
+
+      <div class="clock-box">
+        <span id="clock">00:00:00</span>
+        <small id="date"></small>
       </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span id="liveClock">--:--:--</span></div>
+
+      <div class="ornament">✦ ───────── ❖ ───────── ✦</div>
     </section>
 
-    <section class="section-shell about-section" id="about">
-      <div class="section-heading reveal"><p class="eyebrow">01 / THE STORY</p><h2>Sedikit tentang <em>gw.</em></h2></div>
-      <div class="about-grid">
-        <div class="about-ornament reveal"><div class="ornament-circle"><span>✦</span><b>A</b></div><p>STAY CURIOUS<br>KEEP CREATING</p></div>
-        <div class="about-copy reveal"><p class="lead">Gw Abyan — seseorang yang suka mencoba hal baru dan sedang menikmati proses belajar dunia digital.</p><p>Website ini jadi tempat buat memperkenalkan diri, menyimpan karya, dan mendokumentasikan hal-hal yang sedang gw pelajari. Perjalanan masih panjang, jadi bakal ada banyak hal baru di sini.</p><div class="signature">Abyan <span>✦</span></div></div>
-      </div>
-    </section>
+    <section id="tentang" class="section reveal">
+      <p class="number">01 / TENTANG</p>
+      <h2>Tentang <span>Gw</span></h2>
+      <div class="section-line"></div>
 
-    <section class="interests-section" id="interests">
-      <div class="section-shell">
-        <div class="section-heading reveal"><p class="eyebrow">02 / WHAT I ENJOY</p><h2>Hal yang gw <em>suka.</em></h2><p class="section-intro">Dua hal yang sering jadi bagian dari waktu luang gw.</p></div>
-        <div class="interest-grid">
-          <article class="interest-card reveal"><div class="interest-icon">≈</div><p class="card-number">01 — ACTIVE</p><h3>Berenang</h3><p>Menikmati waktu di air, bergerak, dan menyegarkan pikiran.</p><span class="card-watermark">W</span></article>
-          <article class="interest-card reveal"><div class="interest-icon">✧</div><p class="card-number">02 — PLAY</p><h3>Main game</h3><p>Suka menjelajahi dunia game, tantangan, dan pengalaman baru.</p><span class="card-watermark">G</span></article>
-          <article class="interest-card interest-card-highlight reveal"><div class="interest-icon">⌘</div><p class="card-number">03 — LEARNING</p><h3>Ngoding</h3><p>Belajar membuat ide sederhana jadi sesuatu yang bisa digunakan.</p><span class="card-watermark">C</span></article>
+      <div class="about-card">
+        <div class="about-symbol">A</div>
+        <div class="about-text">
+          <h3>Halo, gw Abyan Al-Hasbi.</h3>
+          <p>
+            Gw sekolah di PonPes ATTAHIYAH.
+            Gw suka belajar hal baru, terutama di bidang
+            teknologi dan coding.
+          </p>
+          <p>
+            Website ini jadi tempat gw memperkenalkan diri,
+            berbagi hobi, dan menampilkan proyek-proyek
+            yang sedang gw kerjakan.
+          </p>
         </div>
       </div>
     </section>
 
-    <section class="section-shell projects-section" id="projects">
-      <div class="section-heading reveal"><p class="eyebrow">03 / SELECTED WORK</p><h2>Proyek pilihan <em>gw.</em></h2><p class="section-intro">Karya kecil hari ini, pengalaman besar buat nanti.</p></div>
-      <div class="project-grid">
-        <article class="project-card project-feature reveal">
-          <div class="project-preview preview-portfolio"><div class="preview-top"><span>ABYAN.</span><span>PORTFOLIO / 001</span></div><div class="preview-center"><small>WELCOME TO MY SPACE</small><strong>Build. Learn.<br><i>Repeat.</i></strong><span class="preview-rule"></span></div><div class="preview-bottom"><span>PERSONAL WEBSITE</span><span>✦</span></div></div>
-          <div class="project-info"><div><p class="card-number">PROJECT 001 · HTML / CSS / JS</p><h3>Website Perkenalan</h3><p>Website pribadi untuk memperkenalkan diri dan menampilkan perjalanan belajar coding.</p></div><a class="project-link" href="https://abyanalhasbi.github.io" target="_blank" rel="noopener noreferrer" aria-label="Lihat website perkenalan">↗</a></div>
+    <section id="hobi" class="section reveal">
+      <p class="number">02 / KEGIATAN</p>
+      <h2>Hobi <span>Gw</span></h2>
+      <div class="section-line"></div>
+
+      <div class="hobby-grid">
+        <article class="card">
+          <div class="card-icon">〰</div>
+          <h3>Berenang</h3>
+          <p>Menikmati waktu di air dan menyegarkan pikiran.</p>
         </article>
-        <article class="project-card reveal"><div class="project-preview preview-coming"><span class="coming-star">✦</span><span>YOUR NEXT IDEA</span><strong>Coming<br>soon.</strong><small>IN PROGRESS</small></div><div class="project-info"><div><p class="card-number">PROJECT 002</p><h3>Proyek berikutnya</h3><p>Ruang untuk karya baru yang sedang disiapkan.</p></div><span class="project-link muted">✧</span></div></article>
-        <article class="project-card reveal"><div class="project-preview preview-coming preview-coming-alt"><span class="coming-star">✧</span><span>THE NEXT CHAPTER</span><strong>Stay<br>tuned.</strong><small>IDE LOADING</small></div><div class="project-info"><div><p class="card-number">PROJECT 003</p><h3>Eksperimen baru</h3><p>Tempat untuk mencoba ide dan hal-hal yang belum pernah dibuat.</p></div><span class="project-link muted">✧</span></div></article>
+
+        <article class="card">
+          <div class="card-icon">♟</div>
+          <h3>Main Game</h3>
+          <p>Menjelajahi dunia game dan mencoba tantangan baru.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">⌘</div>
+          <h3>Coding</h3>
+          <p>Belajar membuat website dan mengembangkan ide.</p>
+        </article>
       </div>
     </section>
 
-    <section class="quote-section"><div class="section-shell reveal"><span class="quote-mark">“</span><blockquote>Great things are built<br>one <em>small step</em> at a time.</blockquote><p>— A REMINDER TO KEEP GOING —</p></div></section>
+    <section id="proyek" class="section reveal">
+      <p class="number">03 / KARYA</p>
+      <h2>Proyek <span>Gw</span></h2>
+      <div class="section-line"></div>
 
-    <section class="section-shell contact-section" id="contact">
-      <div class="contact-panel reveal"><div><p class="eyebrow">04 / SAY HELLO</p><h2>Punya ide menarik?<br><em>Let’s connect.</em></h2><p>Terima kasih sudah mampir. Lu bisa menyapa lewat media sosial.</p><a class="button button-gold" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Kunjungi Instagram <span>↗</span></a></div><div class="contact-seal"><span>✦</span><b>A</b><small>ABYAN AL-HASBI</small></div></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <span class="tag">HTML • CSS • JS</span>
+          <h3>Website Perkenalan</h3>
+          <p>
+            Website pribadi pertama gw dengan tema klasik,
+            animasi, dan berbagai fitur menarik.
+          </p>
+          <a class="project-link" href="https://abyanalhasbi.github.io">
+            Lihat Website ↗
+          </a>
+        </article>
+
+        <article class="project-card coming">
+          <span class="tag">SEGERA HADIR</span>
+          <h3>Proyek Berikutnya</h3>
+          <p>Masih dalam proses persiapan. Tunggu update berikutnya.</p>
+        </article>
+
+        <article class="project-card coming">
+          <span class="tag">SEGERA HADIR</span>
+          <h3>Proyek Berikutnya</h3>
+          <p>Akan ada karya baru yang gw buat selanjutnya.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote reveal">
+      <span>❝</span>
+      <h2>Perjalanan besar dimulai<br>dari langkah kecil.</h2>
+      <p>KEEP LEARNING • KEEP GROWING</p>
+    </section>
+
+    <section id="kontak" class="section reveal">
+      <p class="number">04 / HUBUNGI</p>
+      <h2>Kontak <span>Gw</span></h2>
+      <div class="section-line"></div>
+
+      <p class="contact-text">Makasih udah mampir ke website gw!</p>
+
+      <div class="contact-buttons">
+        <a class="btn" href="https://instagram.com/abyan_alhsb" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn btn-outline" href="mailto:abyanalhasbi08@gmail.com">Email</a>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-symbol">A</span><span>ABYAN<span class="brand-dot">.</span></span></a><p>Made with curiosity & a little bit of code.</p><span>© <span id="year"></span> ABYAN AL-HASBI</span></footer>
+  <footer>
+    <div class="ornament">❖ ───── ❖</div>
+    <p>© <span id="year"></span> Abyan Al-Hasbi</p>
+    <small>Made with passion and code.</small>
+  </footer>
 
-  <aside class="music-widget" aria-label="Pemutar musik">
-    <audio id="audioPlayer"></audio>
-    <button class="music-play" id="musicPlay" aria-label="Putar musik">▶</button>
-    <div class="music-meta"><strong id="musicTitle">Your soundtrack</strong><label for="musicFile">Pilih audio dari perangkat</label><input type="file" id="musicFile" accept="audio/*"></div>
-    <span class="music-note">♫</span>
-  </aside>
-  <button class="back-top" id="backTop" aria-label="Kembali ke atas">↑</button>
+  <div class="music-player">
+    <button id="musicPlay" aria-label="Putar musik">▶</button>
+    <div class="music-info">
+      <strong id="musicName">Musik Pribadi</strong>
+      <label for="musicFile">Pilih lagu dari perangkat</label>
+      <input type="file" id="musicFile" accept="audio/*">
+    </div>
+  </div>
+
+  <audio id="audio"></audio>
+
+  <button id="backTop" aria-label="Kembali ke atas">↑</button>
+
   <script src="script.js"></script>
 </body>
 </html>
