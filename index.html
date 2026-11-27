@@ -8,7 +8,7 @@
     html { scroll-behavior: smooth; }
     body { margin: 0; font-family: sans-serif; background: #0a0f1f; color: #e6e9f2; text-align: center; }
     nav { position: fixed; top: 16px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; padding: 6px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 999px; backdrop-filter: blur(10px); z-index: 10; }
-    nav a { color: #fff; text-decoration: none; font-size: 14px; font-weight: bold; padding: 8px 14px; border-radius: 999px; }
+    nav a { color: #fff; text-decoration: none; font-size: 13px; font-weight: bold; padding: 8px 11px; border-radius: 999px; }
     nav a:hover { background: #2f5bea; }
     section { padding: 100px 24px 40px; max-width: 600px; margin: 0 auto; }
     h1 { font-size: 2.2rem; color: #4f7bff; }
@@ -18,7 +18,19 @@
     .btn { display: inline-block; background: #2f5bea; color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 10px; margin: 6px; font-weight: bold; }
     .foto { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid #4f7bff; box-shadow: 0 0 25px rgba(79,123,255,0.6); }
 
+    /* kartu proyek */
+    .kartu-grid { display: grid; gap: 16px; }
+    .kartu { text-align: left; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 18px; transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease; }
+    .kartu:hover { transform: translateY(-6px); border-color: #4f7bff; box-shadow: 0 10px 30px rgba(79,123,255,0.25); }
+    .kartu h3 { margin: 0 0 6px; color: #fff; }
+    .kartu p { margin: 0 0 12px; color: #aab3cc; font-size: 14px; }
+    .tag { display: inline-block; font-size: 12px; background: rgba(79,123,255,0.2); color: #8fb0ff; padding: 4px 10px; border-radius: 999px; margin-right: 6px; }
+    .kartu .btn { margin: 8px 0 0; padding: 8px 16px; font-size: 14px; }
+    .kosong { opacity: 0.6; }
+
     /* animasi muncul pas scroll */
+    .js .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s ease, transform 0.8s ease; }
+    .js .reveal.show { opacity: 1; transform: none; }
   </style>
 </head>
 <body>
@@ -26,6 +38,7 @@
     <a href="#home">Home</a>
     <a href="#tentang">Tentang</a>
     <a href="#hobi">Hobi</a>
+    <a href="#proyek">Proyek</a>
     <a href="#kontak">Kontak</a>
   </nav>
 
@@ -46,6 +59,29 @@
       <li>Berenang</li>
       <li>Main Game</li>
     </ul>
+  </section>
+
+  <section id="proyek" class="reveal">
+    <h2>Proyek</h2>
+    <div class="kartu-grid">
+      <div class="kartu">
+        <h3>Website Perkenalan</h3>
+        <p>Proyek pertama gw: website pribadi dengan tema gelap, navbar melayang, dan animasi scroll.</p>
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        <br>
+        <a class="btn" href="https://abyanalhasbi.github.io">Lihat</a>
+      </div>
+
+      <div class="kartu kosong">
+        <h3>Proyek Berikutnya</h3>
+        <p>Segera hadir.</p>
+      </div>
+
+      <div class="kartu kosong">
+        <h3>Proyek Berikutnya</h3>
+        <p>Segera hadir.</p>
+      </div>
+    </div>
   </section>
 
   <section id="kontak" class="reveal">
